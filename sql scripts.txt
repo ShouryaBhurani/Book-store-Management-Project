@@ -1,0 +1,24 @@
+create database bookstore;
+use bookstore;
+
+create table books (
+book_id int primary key,
+book_name varchar(50),
+author varchar(50),
+publisher varchar(50),
+stock int,
+cprice int,
+sprice int,
+profit int
+);
+
+create table table_1(
+order_date datetime,
+c_name varchar(20),
+book_id int,
+book_name varchar(50),
+mrp int,
+qnt int,
+total int,
+order_id int primary key
+);
