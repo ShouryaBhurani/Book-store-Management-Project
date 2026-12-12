@@ -58,7 +58,7 @@ insert into books values(57,'Hannibal','Harris, Thomas','Random House',26,480,54
 insert into books values(58,'The Lord of the Rings','Tolkien, J. R. R.','HarperCollins',32,510,590,80);
 insert into books values(59,'The Interpretation of Murder','Rubenfeld, Jed','Headline',28,590,640,50);	
 insert into books values(60,'Sharon Osbourne Extreme:My Autobiography','Osbourne, Sharon','Little, Brown Book',29,500,570,70);
- insert into books values(61,'Alchemist,The:A Fable About Following Your Dream','Coelho, Paulo','HarperCollins',35,590,640,50);
+insert into books values(61,'Alchemist,The:A Fable About Following Your Dream','Coelho, Paulo','HarperCollins',35,590,640,50);
 insert into books values(62,'At My Mothers Knee ...:and Other Low Joints','O Grady, Paul','Transworld',25,500,570,70);
 insert into books values(63,'Notes from a Small Island','Bryson, Bill','Transworld',28,480,540,60);
 insert into books values(64,'Return of the Naked Chef,The','Oliver, Jamie','Penguin',26,500,540,40);
